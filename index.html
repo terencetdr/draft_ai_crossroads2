@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Crossroads | China x Singapore</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8fafc;
+    color: #111;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1677442136019-21780ecad995');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 { font-size: 48px; }
+.hero h2 { font-weight: 300; }
+
+/* GENERAL */
+.section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn {
+    padding: 12px 24px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.lang-toggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+}
+</style>
+
+<script>
+function switchLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+        el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+    });
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="lang-toggle">
+<button onclick="switchLang('en')">EN</button>
+<button onclick="switchLang('cn')">中文</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+<div data-lang="en">
+<h1>AI Crossroads | China × Singapore</h1>
+<h2>Winning with AI+ Singapore Edition</h2>
+<p>[INSERT DATE] • [INSERT LOCATION]</p>
+</div>
+
+<div data-lang="cn" style="display:none">
+<h1>AI交汇点 | 中国 × 新加坡</h1>
+<h2>赢在AI+ 新加坡站</h2>
+</div>
+
+<a href="#participant" class="btn">Apply as Participant</a>
+<a href="#audience" class="btn">Join the Event</a>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+
+<div data-lang="en">
+<h2>About the Programme</h2>
+
+<p>
+“Winning with AI+” is a flagship documentary-style venture and innovation programme jointly produced by China Media Group (CCTV) and regional governments. It focuses on the rapid development and real-world application of artificial intelligence across industries.
+</p>
+
+<p>
+The programme highlights breakthrough AI technologies applied across sectors such as smart manufacturing, enterprise productivity, robotics, and intelligent systems—demonstrating how AI is transforming industries and redefining the future of work and life.
+</p>
+
+<p>
+Through pitch sessions, investor engagement, and real-world documentation, the programme provides startups and innovators with a platform to showcase their solutions, gain exposure, and connect with capital and industry partners. It has already facilitated multiple investment outcomes and strategic collaborations.
+</p>
+
+<p>
+Filmed across innovation hubs, the programme captures the journey of AI companies from concept to commercialisation—highlighting both the challenges and breakthroughs in building frontier technologies.
+</p>
+
+<p>
+Beyond the programme itself, the Singapore edition will also feature curated activities including:
+<ul>
+<li>Cross-border AI ecosystem discussions (China × Singapore)</li>
+<li>Fireside chats and sharing sessions</li>
+<li>Networking interactions between founders, investors, and enterprises</li>
+</ul>
+</p>
+
+<p>
+This initiative aims to serve as a bridge between China’s advanced AI capabilities and Singapore’s innovation ecosystem—creating real opportunities for collaboration, expansion, and knowledge exchange.
+</p>
+</div>
+
+<div data-lang="cn" style="display:none">
+<h2>项目介绍</h2>
+<p>
+《赢在AI+》是由中央广播电视总台与地方政府联合打造的大型AI创投纪实节目，聚焦人工智能在各行业中的实际应用与产业落地。
+</p>
+<p>
+节目通过路演、投资对接和真实记录企业发展过程，帮助AI企业获得曝光、融资机会及产业合作资源。
+</p>
+<p>
+新加坡站将结合交流、分享及生态互动，促进中新AI产业合作与发展。
+</p>
+</div>
+
+</section>
+
+<!-- WHY IT MATTERS -->
+<section class="section">
+<h2>Why It Matters</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<h3>China AI Frontier</h3>
+<p>China leads in large-scale AI deployment, from smart manufacturing to robotics and applied AI at industrial scale.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565967511849-76a60a516170">
+<h3>Singapore Innovation Hub</h3>
+<p>Singapore supports startups through strong policy, funding ecosystems, and innovation districts like one-north.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978">
+<h3>Cross-Border Collaboration</h3>
+<p>Bringing together technopreneurs, investors, and innovators across Asia to build the future of AI.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PARTICIPANT -->
+<section class="section" id="participant">
+<h2>Apply as Participant</h2>
+
+<p>
+Selected participants will have the opportunity to pitch as part of the “Winning with AI+” programme to a panel of industry experts and investors. Selected pitches may be featured on CCTV, providing international exposure across China.
+</p>
+
+<p>
+Both China and Singapore AI companies are welcome. Applications will be reviewed, and only shortlisted candidates will be notified.
+</p>
+
+<form>
+<input placeholder="Company Name">
+<input placeholder="Website">
+<input placeholder="Country">
+<input placeholder="Year Founded">
+<input placeholder="Industry">
+
+<select>
+<option>Funding Stage</option>
+<option>Seed</option>
+<option>Series A</option>
+<option>Series B+</option>
+</select>
+
+<input placeholder="Total Funding Raised">
+<input placeholder="Team Size">
+
+<textarea placeholder="Company Description"></textarea>
+<textarea placeholder="AI Solution"></textarea>
+<textarea placeholder="Use Case / Market"></textarea>
+
+<input placeholder="Founder Name">
+<input placeholder="Email">
+<input placeholder="Phone">
+
+<input type="file">
+
+<button class="btn">Submit Application</button>
+</form>
+</section>
+
+<!-- AUDIENCE -->
+<section class="section" id="audience">
+<h2>Join Us in the Event</h2>
+
+<p>
+Register your interest to attend the event live. Selected attendees will have the opportunity to witness the programme filming, engage with AI founders, investors, and industry experts, and participate in networking sessions.
+</p>
+
+<form>
+<input placeholder="Name">
+<input placeholder="Company">
+<input placeholder="Role">
+<input placeholder="Industry">
+<input placeholder="Email">
+<input placeholder="Phone">
+
+<textarea placeholder="Why do you want to attend?"></textarea>
+<textarea placeholder="What value can you contribute?"></textarea>
+
+<button class="btn">Submit Registration</button>
+</form>
+</section>
+
+<!-- SINGAPORE GUIDE -->
+<section class="section">
+<h2>Explore Singapore</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd">
+<h3>Getting Around</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908177522-040f0db9c89b">
+<h3>Food Culture</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60d">
+<h3>Attractions</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+<h3>Accommodation</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091870627-3d9c54a3c1c4">
+<h3>AI Ecosystem</h3>
+</div>
+
+</div>
+</section>
+
+<footer class="section">
+<p>Contact: [INSERT EMAIL]</p>
+</footer>
+
+</body>
+</html>
